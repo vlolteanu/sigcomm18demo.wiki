@@ -5,8 +5,11 @@
 You'll need to clone the following repos:
 
 ` git clone https://github.com/45G/libsocks6msg.git`
+
  `git clone https://github.com/45G/libsocks6util.git`
+
  `git clone https://github.com/vlolteanu/wolfssl.git -b linuxcentric`
+
  `git clone https://github.com/45G/sixtysocks.git`
 
 ## Building libsocks6msg
